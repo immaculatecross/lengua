@@ -4,4 +4,11 @@ Single source of truth for what gets built. Statuses: `backlog` â†’ `building` â
 
 | ID | Status | Feature | Acceptance criteria |
 |---|---|---|---|
-| F-000 | backlog | Toolchain | Stack chosen in Define; `lint`, `typecheck`, `test` are real commands (the scaffolded placeholders fail on purpose); coverage ratchet armed. |
+| F-000 | built | Toolchain | Stack chosen in Define; `lint`, `typecheck`, `test` are real commands (the scaffolded placeholders fail on purpose); coverage ratchet armed. |
+| F-001 | backlog | Shell and settings | Accessible application shell exposes target-language and daily-goal settings, persists them locally, and restores them after reload. |
+| F-002 | backlog | Resilient 30-minute recorder | Learners can record, pause, resume, and stop up to 30 minutes of audio; interruption and retry states preserve a recoverable local copy. |
+| F-003 | backlog | Native-audio analysis | Browser audio reaches `gpt-realtime-2.1` through ephemeral credentials, returns structured grammar, vocabulary, and pronunciation findings from native audio (no STT, no transcript), and does not store server-side audio. |
+| F-004 | backlog | Findings inbox and daily release | Learners can accept or dismiss findings; the daily release creates at most 20 new cards with a ~7 grammar / ~7 vocabulary / ~6 pronunciation target and cross-category backfill. |
+| F-005 | backlog | FSRS review | Due contextual productive-recall cards (including spoken pronunciation recall) can be answered and graded, and `ts-fsrs` persists the resulting schedule locally. |
+| F-006 | backlog | Mini-lessons | Accepted findings can open short contextual lessons whose completion returns the learner to the originating correction or review. |
+| F-007 | backlog | Privacy, QA, and deploy | Automated checks cover retention and credential boundaries, accessibility and supported-browser flows pass, and the production deployment passes a documented smoke test. |
